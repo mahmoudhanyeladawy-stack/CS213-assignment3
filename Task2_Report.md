@@ -27,11 +27,5 @@ Suggested tests:
 ## 5. Challenges
 The main implementation challenges are enforcing the correct odd/even number for each turn, preventing reuse of numbers, and checking all eight possible winning lines. These are handled in `NumericalBoard`, keeping the game rules separate from input and display code.
 
-## 6. Screenshots
-Add screenshots from your own program run in this section:
-- Screenshot 1: the initial board and player setup.
-- Screenshot 2: a game in progress showing both odd and even moves.
-- Screenshot 3: a winning result or a draw result.
-
-## 7. Conclusion
+## 6. Conclusion
 The game is implemented using inheritance from the supplied framework. The framework handles the game loop, player turns, and display flow, while the derived classes implement the rules and console input specific to Numerical Tic-Tac-Toe.
