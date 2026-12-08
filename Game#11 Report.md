@@ -39,9 +39,3 @@ To adhere strictly to the **Open/Closed Principle (OCP)**, the game was implemen
 * **Rethinking Draw Conditions:** Standard $3 \times 3$ boards check `n_moves == 9` for a draw. In Infinity Tic-Tac-Toe, `n_moves` grows indefinitely while active cells never exceed six, requiring `is_draw()` to be redesigned around the game's non-terminating grid capacity.
 
 ---
-
-## 5. Execution Snapshots
-> **[Insert 2–3 screenshots here showing:]**
-> 1. Player setup and initial moves (Moves 1–6).
-> 2. Move 7+ demonstrating the disappearance of the oldest mark on the $3 \times 3$ grid.
-> 3. Final winning alignment and victory message from `GameEngine`.
