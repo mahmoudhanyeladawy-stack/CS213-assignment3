@@ -5,6 +5,8 @@
 #include "Misere_XO.h"
 #include "Diamond_XO.h"
 #include "Memory_XO.h"
+#include "FourByFour_XO.h"
+#include "Pyramid_XO.h"
 #include <iostream>
 #include <limits>
 
@@ -25,6 +27,25 @@ void play_memory_xo() {
     bgf::GameEngine<char> game(board, players, ui);
     game.run();
 }
+
+void play_four_by_four_xo() {
+    auto ui = std::make_shared<FourByFourConsoleUI>();
+    auto board = std::make_shared<FourByFourBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_pyramid_xo() {
+    auto ui = std::make_shared<PyramidConsoleUI>();
+    auto board = std::make_shared<PyramidBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
 
 void play_infinity_xo() {
     auto ui = std::make_shared<InfinityConsoleUI>();
