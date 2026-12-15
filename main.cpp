@@ -4,12 +4,22 @@
 #include "NumericalTicTacToe.h"
 #include "Misere_XO.h"
 #include "Diamond_XO.h"
+#include "Memory_XO.h"
 #include <iostream>
 #include <limits>
 
 void play_xo() {
     auto ui = std::make_shared<XOConsoleUI>();
     auto board = std::make_shared<XOBoard>();
+    auto players = ui->setup_players();
+
+    bgf::GameEngine<char> game(board, players, ui);
+    game.run();
+}
+
+void play_memory_xo() {
+    auto ui = std::make_shared<MemoryConsoleUI>();
+    auto board = std::make_shared<MemoryBoard>();
     auto players = ui->setup_players();
 
     bgf::GameEngine<char> game(board, players, ui);
