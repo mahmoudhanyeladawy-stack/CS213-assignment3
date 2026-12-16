@@ -1,5 +1,6 @@
 #include "Misere_XO.h"
 
+
 namespace {
     char other(char s) { return s == 'X' ? 'O' : 'X'; }
 
