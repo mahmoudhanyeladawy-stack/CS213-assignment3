@@ -7,6 +7,7 @@
 #include "Memory_XO.h"
 #include "FourByFour_XO.h"
 #include "Pyramid_XO.h"
+#include "SmartAIPlayer.h"
 #include <iostream>
 #include <limits>
 
