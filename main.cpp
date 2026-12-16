@@ -88,8 +88,9 @@ int main() {
             << "1. Classic X-O (3x3)\n"
             << "2. Infinity Tic-Tac-Toe (3x3)\n"
             << "3. Numerical Tic-Tac-Toe (3x3)\n"
-            << "4. Misere Tic-Tac-Toe (3x3)\n"
-            << "5. Diamond Tic-Tac-Toe\n"
+            << "4. Memory X-O (3x3)\n"
+            << "5. Misere X-O (3x3)\n"
+            << "6. Diamond X-O\n"
             << "0. Exit\n"
             << "Choose a game: ";
 
@@ -113,9 +114,12 @@ int main() {
             play_numerical_xo();
             break;
         case 4:
-            play_misere_xo();
+            play_memory_xo();
             break;
         case 5:
+            play_misere_xo();
+            break;
+        case 6:
             play_diamond_xo();
             break;
         default:
