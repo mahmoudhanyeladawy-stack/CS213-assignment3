@@ -1,0 +1,1 @@
+$gameCpp = Get-ChildItem "cpp files\*.cpp" | Where-Object { $_.Name -ne "XO-Windows.cpp" } | Select-Object -ExpandProperty FullName; $guiCpp = Get-ChildItem "Games GUI\*.cpp" | Select-Object -ExpandProperty FullName; g++ -std=c++17 -mwindows -I"Headers" -I"." -I"Games GUI" $guiCpp $gameCpp -o "GamesGUI_App.exe"
