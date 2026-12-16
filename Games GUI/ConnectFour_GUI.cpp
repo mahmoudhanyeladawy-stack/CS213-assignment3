@@ -5,7 +5,7 @@
 #include <string>
 
 #include "BoardGame_Framework.h"
-#include "Connect 4.h"
+#include "Connect_Four.h"
 
 namespace {
 
