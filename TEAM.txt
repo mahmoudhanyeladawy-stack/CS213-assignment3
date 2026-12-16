@@ -1,23 +1,28 @@
 // File with team details and who did which part of the code
 SECTION:       S43.s44
 
-ZIP_FILE:      CS213_A3_Part1_S43,s44_TA(Andrew)_20250526_20251378_20250629_20250369.zip
+ZIP_FILE:      CS213_A3_Part2_S43,s44_TAAndrew_20250526_20251378_20250629_20250369.zip
 
 ID1:           20250526 
 NAME1:         Mazen Mohamed Abdelhamed
-FILES1:        Game(2)Infinity Tic Tac Toe(XO)
+FILES1:        Game(2)Infinity Tic Tac Toe(XO) (group game), 5x5 & word Tic Tac Toe , GUI & it's video
 
 ID2:           20251378
 NAME2:         Mahoud hany Abdelmoneim
-FILES2:        organizing pdf report 
+FILES2:        organizing pdf report , Pyramid & 4by4 Tic Tac Toe , Smart AI player, Memory xo (group game)
 
 ID3:           20250629
 NAME3:         Marwan Mohamed Hamed
-FILES3:        Game(1)Numerical Tic Tac Toe
+FILES3:        Game(1)Numerical Tic Tac Toe (group game) ,Misere & Daimond Tic Tac Toe
 
 ID4:           20250369
 NAME4:         Abdelrahman Amr Mohamed Ibrahim
-FILES4:        the UML class daigram & it's methods
+FILES4:        the UML class daigram & it's methods,SUS 1 ,Four in raw , class daugram video
+
+GUI video link :
+
+CLASS DAIGRAM video link :
+
 
 
 
