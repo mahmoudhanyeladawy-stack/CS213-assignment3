@@ -52,18 +52,17 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> MemoryConsoleUI::setup_players
     for (int i = 0; i < 2; ++i) {
         std::string label = std::string("Player ") + symbols[i];
         std::string name = prompt_player_name(label);
-       std::cout << "Choose type for " << label << " (1: Human, 2: Random, 3: Smart AI): ";
-        int type_choice;
-        std::cin >> type_choice;
+        bgf::PlayerType type = prompt_player_type(label);
 
-        if (type_choice == 1) {
-            players[i] = std::make_shared<bgf::Player<char>>(name, symbols[i], bgf::PlayerType::HUMAN);
-        } else if (type_choice == 2) {
+        if (type == bgf::PlayerType::RANDOM) {
             players[i] = std::make_shared<bgf::RandomPlayer<char>>(name, symbols[i]);
-        } else {
+        } else if (type == bgf::PlayerType::AI) {
             char opp = (symbols[i] == 'X') ? 'O' : 'X';
             players[i] = std::make_shared<SmartAIPlayer<char>>(name, symbols[i], opp, 6);
+        } else {
+            players[i] = std::make_shared<bgf::Player<char>>(name, symbols[i], bgf::PlayerType::HUMAN);
         }
+    }
     return players;
 }
 
