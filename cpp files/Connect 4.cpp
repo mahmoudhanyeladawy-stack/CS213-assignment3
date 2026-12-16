@@ -1,4 +1,4 @@
-#include "Four_Game.h"
+#include "Connect 4.h"
 #include <iostream>
 #include <limits>
 #include <utility>
