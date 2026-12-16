@@ -1,4 +1,5 @@
 #include "Pyramid_XO.h"
+#include "SmartAIPlayer.h"
 
 bool PyramidBoard::is_valid_cell(int x, int y) const {
     return (x == 0 && y == 2) ||
@@ -52,13 +53,19 @@ std::array<std::shared_ptr<bgf::Player<char>>, 2> PyramidConsoleUI::setup_player
     std::array<std::shared_ptr<bgf::Player<char>>, 2> players;
     char symbols[2] = { 'X', 'O' };
 
-    for (int i = 0; i < 2; ++i) {
+   for (int i = 0; i < 2; ++i) {
         std::string label = std::string("Player ") + symbols[i];
         std::string name = prompt_player_name(label);
-        if (prompt_player_type(label) == bgf::PlayerType::HUMAN)
-            players[i] = std::make_shared<bgf::Player<char>>(name, symbols[i], bgf::PlayerType::HUMAN);
-        else
+        bgf::PlayerType type = prompt_player_type(label);
+
+        if (type == bgf::PlayerType::RANDOM) {
             players[i] = std::make_shared<bgf::RandomPlayer<char>>(name, symbols[i]);
+        } else if (type == bgf::PlayerType::AI) {
+            char opp = (symbols[i] == 'X') ? 'O' : 'X';
+            players[i] = std::make_shared<SmartAIPlayer<char>>(name, symbols[i], opp, 7);
+        } else {
+            players[i] = std::make_shared<bgf::Player<char>>(name, symbols[i], bgf::PlayerType::HUMAN);
+        }
     }
     return players;
 }
