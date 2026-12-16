@@ -1,4 +1,4 @@
-#include "SUS_Game.h"
+#include "SUS.h"
 #include <iostream>
 #include <limits>
 #include <utility>
