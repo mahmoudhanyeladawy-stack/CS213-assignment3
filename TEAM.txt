@@ -21,8 +21,11 @@ FILES4:        the UML class daigram & it's methods,SUS 1 ,Four in raw , class d
 
 GUI video link :
 
+
 CLASS DAIGRAM video link :
+https://youtu.be/2GXUMivsKno?si=t7TCrMKg3sCs
 
-
+REPORT LINK :
+https://docs.google.com/document/d/1WlDA1HtWrfc6MDWc8QmCV0sWhwkSETsAW7MrSjdrguM/edit?usp=sharing
 
 
