@@ -1,4 +1,4 @@
-#include "Connect 4.h"
+#include "Connect_Four.h"
 #include <iostream>
 #include <limits>
 #include <utility>
