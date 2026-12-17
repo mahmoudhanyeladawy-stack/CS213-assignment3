@@ -1,7 +1,7 @@
 // File with team details and who did which part of the code
 SECTION:       S43.s44
 
-ZIP_FILE:      CS213_A3_Part2_S43,s44_TAAndrew_20250526_20251378_20250629_20250369.zip
+ZIP_FILE:      A3_Part2_S43_S44_TAAndrew_20250526_20251378_20250629_20250369.zip
 
 ID1:           20250526 
 NAME1:         Mazen Mohamed Abdelhamed
