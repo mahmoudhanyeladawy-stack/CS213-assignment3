@@ -8,7 +8,7 @@ NAME1:         Mazen Mohamed Abdelhamed
 FILES1:        Game(2)Infinity Tic Tac Toe(XO) (group game), 5x5 & word Tic Tac Toe , GUI & it's video
 
 ID2:           20251378
-NAME2:         Mahoud hany Abdelmoneim
+NAME2:         Mahmoud Hany Abdelmoneim
 FILES2:        organizing pdf report , Pyramid & 4by4 Tic Tac Toe , Smart AI player, Memory xo (group game)
 
 ID3:           20250629
