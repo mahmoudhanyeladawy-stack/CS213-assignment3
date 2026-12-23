@@ -4,7 +4,6 @@
 #include <cstdlib>
 
 namespace {
-    // horizontal, vertical, diagonal, anti-diagonal
     constexpr int DIRS[4][2] = { {0, 1}, {1, 0}, {1, 1}, {1, -1} };
     constexpr int WIN_SCORE = 1000000;
     constexpr int SEARCH_DEPTH = 4;
@@ -44,7 +43,7 @@ bool DiamondBoard::undo_move(const bgf::Move<char>& move) {
 }
 
 bool DiamondBoard::has_winning_pattern(char s) const {
-    int longest[4] = { 0, 0, 0, 0 }; // longest run in each direction
+    int longest[4] = { 0, 0, 0, 0 };
 
     for (int d = 0; d < 4; ++d) {
         for (int i = 0; i < SIZE; ++i) {
@@ -83,7 +82,6 @@ std::vector<bgf::Move<char>> DiamondBoard::get_valid_moves(char symbol) const {
     for (int i = 0; i < SIZE; ++i)
         for (int j = 0; j < SIZE; ++j)
             if (board[i][j] == EMPTY) moves.emplace_back(i, j, symbol);
-    // Center cells first: better moves early means more alpha-beta pruning.
     std::stable_sort(moves.begin(), moves.end(), [](const auto& a, const auto& b) {
         return std::abs(a.get_x() - 3) + std::abs(a.get_y() - 3)
              < std::abs(b.get_x() - 3) + std::abs(b.get_y() - 3);
@@ -95,7 +93,6 @@ DiamondAIPlayer::DiamondAIPlayer(std::string name, char symbol)
     : bgf::Player<char>(std::move(name), symbol, bgf::PlayerType::AI) {
 }
 
-// Score every window of 3 or 4 cells that only one player can still fill.
 int DiamondAIPlayer::evaluate(const bgf::Board<char>& board, char s) const {
     int score = 0;
     for (const auto& d : DIRS) {
