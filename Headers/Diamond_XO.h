@@ -2,8 +2,6 @@
 
 #include "BoardGame_Framework.h"
 
-// Diamond Tic-Tac-Toe: 25 playable cells shaped as a diamond inside a 7x7 matrix.
-// Win: a line of 4 AND a line of 3 in two different directions (may share one mark).
 class DiamondBoard : public bgf::Board<char> {
 public:
     static constexpr int SIZE = 7;
@@ -26,7 +24,6 @@ private:
     bool has_winning_pattern(char s) const;
 };
 
-// Depth-limited minimax (alpha-beta) with a heuristic.
 class DiamondAIPlayer : public bgf::Player<char> {
 public:
     DiamondAIPlayer(std::string name, char symbol);
