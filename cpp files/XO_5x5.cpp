@@ -58,7 +58,6 @@ std::vector<bgf::Move<char>> XO5x5Board::get_valid_moves(char symbol) const {
 int XO5x5Board::count_three_in_a_row(char sym) const {
     int count = 0;
 
-    // 1. الصفوف الأفقية
     for (int r = 0; r < rows; ++r) {
         for (int c = 0; c <= columns - 3; ++c) {
             if (board[r][c] == sym &&
@@ -69,7 +68,6 @@ int XO5x5Board::count_three_in_a_row(char sym) const {
         }
     }
 
-    // 2. الأعمدة الرأسية
     for (int c = 0; c < columns; ++c) {
         for (int r = 0; r <= rows - 3; ++r) {
             if (board[r][c] == sym &&
@@ -80,7 +78,6 @@ int XO5x5Board::count_three_in_a_row(char sym) const {
         }
     }
 
-    // 3. الأقطار من أعلى اليسار إلى أسفل اليمين
     for (int r = 0; r <= rows - 3; ++r) {
         for (int c = 0; c <= columns - 3; ++c) {
             if (board[r][c] == sym &&
@@ -91,7 +88,6 @@ int XO5x5Board::count_three_in_a_row(char sym) const {
         }
     }
 
-    // 4. الأقطار من أعلى اليمين إلى أسفل اليسار
     for (int r = 0; r <= rows - 3; ++r) {
         for (int c = 2; c < columns; ++c) {
             if (board[r][c] == sym &&
@@ -168,7 +164,6 @@ std::optional<bgf::Move<char>> XO5x5AIPlayer::choose_move() {
         }
 
         int score = evaluate_board(*copy);
-        // أفضلية بسيطة للمركز (2, 2) عند تساوي النقاط المباشرة
         if (move.get_x() == 2 && move.get_y() == 2) {
             score += 1;
         }
