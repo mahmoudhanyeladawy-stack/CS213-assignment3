@@ -1,5 +1,5 @@
 #include "FourByFour_XO.h"
-#include "SmartAIPlayer"
+#include "SmartAIPlayer.h"
 
 FourByFourBoard::FourByFourBoard() : bgf::Board<char>(4, 4, ' ') {
     board[0] = { 'O', 'X', 'O', 'X' };
