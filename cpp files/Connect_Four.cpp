@@ -1,4 +1,5 @@
 #include "Connect_Four.h"
+#include "SmartAIPlayer"
 #include <iostream>
 #include <limits>
 #include <utility>
